@@ -1,0 +1,4 @@
+.page {
+  will-change: opacity, transform, filter;
+  min-height: 100svh;
+}
